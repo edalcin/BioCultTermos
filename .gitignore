@@ -69,4 +69,5 @@ Thumbs.db
 # Security audit reports and related files (local only, sensitive information)
 audit/
 
-graphify-out/site
+# graphify (grafo local, nao versionado)
+graphify-out/
